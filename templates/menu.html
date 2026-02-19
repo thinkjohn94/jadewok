@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Jade Wok 萬里香</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥡</text></svg>">
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a href="/" class="logo">🥢 Jade Wok <span>萬里香</span></a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/menu">Menu</a>
+        <a href="/cart">Cart <span class="cart-badge cart-count" style="display:none">0</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="section">
+    <h2 class="section-title">Our Menu</h2>
+    <p style="text-align:center;color:var(--gray);margin-bottom:1.5rem">🌶 = Hot & Spicy · Free delivery on orders $25+ within 2 miles</p>
+
+    <!-- APPETIZERS -->
+    <div class="menu-category">
+      <h2>Appetizers <span>頭盤</span></h2>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#01</span><span class="item-name">Egg Roll (3)</span></div>
+        <span class="item-price">$4.50</span>
+        <button class="add-btn" onclick="addToCart('Egg Roll (3)', 4.50)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#02</span><span class="item-name">Fried Crispy Chicken Wings</span></div>
+        <span class="item-price">$11.75</span>
+        <button class="add-btn" onclick="addToCart('Fried Crispy Chicken Wings', 11.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#03</span><span class="item-name">Fried Crispy Dumpling</span></div>
+        <span class="item-price">$10.75</span>
+        <button class="add-btn" onclick="addToCart('Fried Crispy Dumpling', 10.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#04</span><span class="item-name">Steamed Dumpling</span></div>
+        <span class="item-price">$10.75</span>
+        <button class="add-btn" onclick="addToCart('Steamed Dumpling', 10.75)">+</button>
+      </div>
+    </div>
+
+    <!-- SOUP -->
+    <div class="menu-category">
+      <h2>Soup <span>湯</span></h2>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#05</span><span class="item-name">🌶 Hot & Sour Soup</span></div>
+        <span class="item-price">$12.75</span>
+        <button class="add-btn" onclick="addToCart('Hot & Sour Soup', 12.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#06</span><span class="item-name">West Lake Beef Soup</span></div>
+        <span class="item-price">$12.75</span>
+        <button class="add-btn" onclick="addToCart('West Lake Beef Soup', 12.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#07</span><span class="item-name">Minced Chicken Corn Soup</span></div>
+        <span class="item-price">$12.75</span>
+        <button class="add-btn" onclick="addToCart('Minced Chicken Corn Soup', 12.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#08</span><span class="item-name">Shredded Pork w/ Seaweed Tofu Soup</span></div>
+        <span class="item-price">$12.75</span>
+        <button class="add-btn" onclick="addToCart('Shredded Pork w/ Seaweed Tofu Soup', 12.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#09</span><span class="item-name">Seafood Bean Curd Soup</span></div>
+        <span class="item-price">$13.75</span>
+        <button class="add-btn" onclick="addToCart('Seafood Bean Curd Soup', 13.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#10</span><span class="item-name">Wor Wonton Soup</span></div>
+        <span class="item-price">$13.75</span>
+        <button class="add-btn" onclick="addToCart('Wor Wonton Soup', 13.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#11</span><span class="item-name">Rice Sizzling Soup</span></div>
+        <span class="item-price">$13.75</span>
+        <button class="add-btn" onclick="addToCart('Rice Sizzling Soup', 13.75)">+</button>
+      </div>
+    </div>
+
+    <!-- PORRIDGE -->
+    <div class="menu-category">
+      <h2>Porridge <span>粥</span></h2>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#12</span><span class="item-name">Chicken Porridge</span></div>
+        <span class="item-price">$8.95</span>
+        <button class="add-btn" onclick="addToCart('Chicken Porridge', 8.95)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#13</span><span class="item-name">Beef Porridge</span></div>
+        <span class="item-price">$8.95</span>
+        <button class="add-btn" onclick="addToCart('Beef Porridge', 8.95)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#14</span><span class="item-name">Pork & Preserved Egg Porridge</span></div>
+        <span class="item-price">$8.95</span>
+        <button class="add-btn" onclick="addToCart('Pork & Preserved Egg Porridge', 8.95)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#15</span><span class="item-name">Fish Filet Porridge</span></div>
+        <span class="item-price">$8.95</span>
+        <button class="add-btn" onclick="addToCart('Fish Filet Porridge', 8.95)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#16</span><span class="item-name">Seafood Porridge</span></div>
+        <span class="item-price">$9.95</span>
+        <button class="add-btn" onclick="addToCart('Seafood Porridge', 9.95)">+</button>
+      </div>
+    </div>
+
+    <!-- FRIED RICE -->
+    <div class="menu-category">
+      <h2>Fried Rice <span>炒飯</span></h2>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#17</span><span class="item-name">Beef Fried Rice</span></div>
+        <span class="item-price">$13.25</span>
+        <button class="add-btn" onclick="addToCart('Beef Fried Rice', 13.25)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#18</span><span class="item-name">Mixed Vegetable Fried Rice</span></div>
+        <span class="item-price">$13.25</span>
+        <button class="add-btn" onclick="addToCart('Mixed Vegetable Fried Rice', 13.25)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#19</span><span class="item-name">B.B.Q. Pork Fried Rice</span></div>
+        <span class="item-price">$13.25</span>
+        <button class="add-btn" onclick="addToCart('B.B.Q. Pork Fried Rice', 13.25)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#20</span><span class="item-name">Chicken Fried Rice</span></div>
+        <span class="item-price">$13.25</span>
+        <button class="add-btn" onclick="addToCart('Chicken Fried Rice', 13.25)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#21</span><span class="item-name">House Special Fried Rice</span></div>
+        <span class="item-price">$14.75</span>
+        <button class="add-btn" onclick="addToCart('House Special Fried Rice', 14.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#22</span><span class="item-name">Shrimp Fried Rice</span></div>
+        <span class="item-price">$14.75</span>
+        <button class="add-btn" onclick="addToCart('Shrimp Fried Rice', 14.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#23</span><span class="item-name">Salty Fish & Chicken Fried Rice</span></div>
+        <span class="item-price">$15.75</span>
+        <button class="add-btn" onclick="addToCart('Salty Fish & Chicken Fried Rice', 15.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#24</span><span class="item-name">Rice (Steamed)</span></div>
+        <span class="item-price">$1.60</span>
+        <button class="add-btn" onclick="addToCart('Rice (Steamed)', 1.60)">+</button>
+      </div>
+    </div>
+
+    <!-- NOODLE SOUP -->
+    <div class="menu-category">
+      <h2>Noodle Soup <span>湯河、湯面、湯米</span></h2>
+      <p class="menu-note">Choice of: Flat Rice Noodle, Egg Noodle, or Vermicelli</p>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#25</span><span class="item-name">Wonton in Supreme Soup</span></div>
+        <span class="item-price">$13.25</span>
+        <button class="add-btn" onclick="addToCart('Wonton in Supreme Soup', 13.25)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#26</span><span class="item-name">Wonton Noodle Soup</span></div>
+        <span class="item-price">$13.25</span>
+        <button class="add-btn" onclick="addToCart('Wonton Noodle Soup', 13.25)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#27</span><span class="item-name">Chicken Noodle Soup</span></div>
+        <span class="item-price">$12.25</span>
+        <button class="add-btn" onclick="addToCart('Chicken Noodle Soup', 12.25)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#28</span><span class="item-name">Beef Noodle Soup</span></div>
+        <span class="item-price">$13.25</span>
+        <button class="add-btn" onclick="addToCart('Beef Noodle Soup', 13.25)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#29</span><span class="item-name">Spareribs w/ Black Bean Noodle Soup</span></div>
+        <span class="item-price">$13.25</span>
+        <button class="add-btn" onclick="addToCart('Spareribs w/ Black Bean Noodle Soup', 13.25)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#30</span><span class="item-name">Beef Stew Noodle Soup</span></div>
+        <span class="item-price">$13.25</span>
+        <button class="add-btn" onclick="addToCart('Beef Stew Noodle Soup', 13.25)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#31</span><span class="item-name">B.B.Q. Wonton Noodle Soup</span></div>
+        <span class="item-price">$13.25</span>
+        <button class="add-btn" onclick="addToCart('B.B.Q. Wonton Noodle Soup', 13.25)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#32</span><span class="item-name">Chicken and Wonton Noodle Soup</span></div>
+        <span class="item-price">$13.25</span>
+        <button class="add-btn" onclick="addToCart('Chicken and Wonton Noodle Soup', 13.25)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#33</span><span class="item-name">Beef Stew Wonton Noodle Soup</span></div>
+        <span class="item-price">$13.75</span>
+        <button class="add-btn" onclick="addToCart('Beef Stew Wonton Noodle Soup', 13.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#34</span><span class="item-name">Seafood Noodle Soup</span></div>
+        <span class="item-price">$13.75</span>
+        <button class="add-btn" onclick="addToCart('Seafood Noodle Soup', 13.75)">+</button>
+      </div>
+    </div>
+
+    <!-- CHOW FUN / CHOW MEIN -->
+    <div class="menu-category">
+      <h2>Chow Fun, Chow Mein, Vermicelli <span>炒河、炒面、炒米粉</span></h2>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#35</span><span class="item-name">Fresh Mixed Vegetable Chow Fun</span></div>
+        <span class="item-price">$13.75</span>
+        <button class="add-btn" onclick="addToCart('Fresh Mixed Vegetable Chow Fun', 13.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#36</span><span class="item-name">Beef or Chicken Chow Fun w/ Soy Sauce</span></div>
+        <span class="item-price">$14.75</span>
+        <button class="add-btn" onclick="addToCart('Beef or Chicken Chow Fun w/ Soy Sauce', 14.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#37</span><span class="item-name">Beef or Chicken Chow Fun w/ Vegetable</span></div>
+        <span class="item-price">$14.75</span>
+        <button class="add-btn" onclick="addToCart('Beef or Chicken Chow Fun w/ Vegetable', 14.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#38</span><span class="item-name">B.B.Q Pork or Shredded Pork Chow Fun</span></div>
+        <span class="item-price">$14.75</span>
+        <button class="add-btn" onclick="addToCart('B.B.Q Pork or Shredded Pork Chow Fun', 14.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#39</span><span class="item-name">🌶 Chicken or Beef Chow Fun w/ Pepper & Black Bean</span></div>
+        <span class="item-price">$14.75</span>
+        <button class="add-btn" onclick="addToCart('Chicken or Beef Chow Fun w/ Pepper & Black Bean', 14.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#40</span><span class="item-name">🌶 Spareribs Chow Fun w/ Pepper & Black Bean</span></div>
+        <span class="item-price">$14.75</span>
+        <button class="add-btn" onclick="addToCart('Spareribs Chow Fun w/ Pepper & Black Bean', 14.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#41</span><span class="item-name">Tomato Beef or Chicken Chow Fun / Chow Mein</span></div>
+        <span class="item-price">$14.75</span>
+        <button class="add-btn" onclick="addToCart('Tomato Beef or Chicken Chow Fun / Chow Mein', 14.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#42</span><span class="item-name">Beef Stew Chow Fun or Chow Mein</span></div>
+        <span class="item-price">$14.75</span>
+        <button class="add-btn" onclick="addToCart('Beef Stew Chow Fun or Chow Mein', 14.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#43</span><span class="item-name">🌶 Singapore Style Chow Fun / Rice Vermicelli</span></div>
+        <span class="item-price">$14.75</span>
+        <button class="add-btn" onclick="addToCart('Singapore Style Chow Fun / Rice Vermicelli', 14.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#44</span><span class="item-name">Shrimp Chow Fun (Dry or Gravy)</span></div>
+        <span class="item-price">$15.75</span>
+        <button class="add-btn" onclick="addToCart('Shrimp Chow Fun', 15.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#45</span><span class="item-name">Seafood Chow Fun (Dry or Gravy)</span></div>
+        <span class="item-price">$15.75</span>
+        <button class="add-btn" onclick="addToCart('Seafood Chow Fun', 15.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#46</span><span class="item-name">House Special Chow Fun or Chow Mein</span></div>
+        <span class="item-price">$15.75</span>
+        <button class="add-btn" onclick="addToCart('House Special Chow Fun or Chow Mein', 15.75)">+</button>
+      </div>
+    </div>
+
+    <!-- CHEF'S SPECIAL -->
+    <div class="menu-category">
+      <h2>Chef's Special <span>厨師推介</span></h2>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#47</span><span class="item-name">Tea Smoked Duck (half)</span></div>
+        <span class="item-price">$18.75</span>
+        <button class="add-btn" onclick="addToCart('Tea Smoked Duck (half)', 18.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#48</span><span class="item-name">House Special Beef</span></div>
+        <span class="item-price">$15.75</span>
+        <button class="add-btn" onclick="addToCart('House Special Beef', 15.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#49</span><span class="item-name">Braised Pig Tail Peanuts</span></div>
+        <span class="item-price">$16.75</span>
+        <button class="add-btn" onclick="addToCart('Braised Pig Tail Peanuts', 16.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#50</span><span class="item-name">Home Made Ginger Chicken (half)</span></div>
+        <span class="item-price">$14.75</span>
+        <button class="add-btn" onclick="addToCart('Home Made Ginger Chicken (half)', 14.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#51</span><span class="item-name">Salty Fish or Salty Egg w/ Steamed Pork</span></div>
+        <span class="item-price">$16.75</span>
+        <button class="add-btn" onclick="addToCart('Salty Fish or Salty Egg w/ Steamed Pork', 16.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#52</span><span class="item-name">Sizzling Beef Steak</span></div>
+        <span class="item-price">$16.75</span>
+        <button class="add-btn" onclick="addToCart('Sizzling Beef Steak', 16.75)">+</button>
+      </div>
+      <div class="menu-item">
+        <div class="item-info"><span class="item-num">#53</span><span class="item-name">Lemon Chicken</span></div>
+        <span class="item-price">$15.75</span>
+        <button class="add-btn" onclick="addToCart('Lemon Chicken', 15.75)">+</button>
+      </div>
+    </div>
+
+    <!-- CHICKEN -->
+    <div class="menu-category">
+      <h2>Chicken <span>All $14.75</span></h2>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L15</span><span class="item-name">Sesame Chicken</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Sesame Chicken', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L16</span><span class="item-name">Sweet and Sour Chicken</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Sweet and Sour Chicken', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L17</span><span class="item-name">Chicken with Broccoli</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Chicken with Broccoli', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L18</span><span class="item-name">🌶 Kung Pao Chicken</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Kung Pao Chicken', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L19</span><span class="item-name">🌶 Chicken w/ Hot Garlic Sauce</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Chicken w/ Hot Garlic Sauce', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L20</span><span class="item-name">Chicken with Mushrooms</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Chicken with Mushrooms', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L21</span><span class="item-name">Chicken w/ Black Bean Sauce</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Chicken w/ Black Bean Sauce', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L22</span><span class="item-name">🌶 Chicken with Curry Sauce</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Chicken with Curry Sauce', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L23</span><span class="item-name">Chicken with String Beans</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Chicken with String Beans', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L24</span><span class="item-name">🌶 Chicken w/ Black Pepper Sauce</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Chicken w/ Black Pepper Sauce', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L25</span><span class="item-name">Chicken Chop Suey</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Chicken Chop Suey', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L26</span><span class="item-name">Chicken with Snow Peas</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Chicken with Snow Peas', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L27</span><span class="item-name">Orange Peel Spicy Chicken</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Orange Peel Spicy Chicken', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L28</span><span class="item-name">Cashew Nut Chicken</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Cashew Nut Chicken', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L29</span><span class="item-name">Mongolian Chicken</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Mongolian Chicken', 14.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L30</span><span class="item-name">Bitter Melon Chicken</span></div><span class="item-price">$14.75</span><button class="add-btn" onclick="addToCart('Bitter Melon Chicken', 14.75)">+</button></div>
+    </div>
+
+    <!-- BEEF -->
+    <div class="menu-category">
+      <h2>Beef <span>All $15.75</span></h2>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L31</span><span class="item-name">Beef with Broccoli</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('Beef with Broccoli', 15.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L32</span><span class="item-name">🌶 Kung Pao Beef</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('Kung Pao Beef', 15.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L33</span><span class="item-name">Beef with Mushrooms</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('Beef with Mushrooms', 15.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L34</span><span class="item-name">🌶 Beef w/ Black Bean Sauce</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('Beef w/ Black Bean Sauce', 15.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L35</span><span class="item-name">🌶 Beef w/ Hot Garlic Sauce</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('Beef w/ Hot Garlic Sauce', 15.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L36</span><span class="item-name">Mongolian Beef</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('Mongolian Beef', 15.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L37</span><span class="item-name">Beef with String Beans</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('Beef with String Beans', 15.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L38</span><span class="item-name">Beef Chop Suey</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('Beef Chop Suey', 15.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L39</span><span class="item-name">Beef with Snow Peas</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('Beef with Snow Peas', 15.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L40</span><span class="item-name">House Special Chief Beef</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('House Special Chief Beef', 15.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L41</span><span class="item-name">Orange Peel Spicy Beef</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('Orange Peel Spicy Beef', 15.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L42</span><span class="item-name">Cashew Nut Beef</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('Cashew Nut Beef', 15.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L43</span><span class="item-name">🌶 Beef with Curry Sauce</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('Beef with Curry Sauce', 15.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L44</span><span class="item-name">Beef Stew w/ Chinese Vegetable</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('Beef Stew w/ Chinese Vegetable', 15.75)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L45</span><span class="item-name">Bitter Melon Beef</span></div><span class="item-price">$15.75</span><button class="add-btn" onclick="addToCart('Bitter Melon Beef', 15.75)">+</button></div>
+    </div>
+
+    <!-- SEAFOOD -->
+    <div class="menu-category">
+      <h2>Seafood <span>All $16.25</span></h2>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L46</span><span class="item-name">Shrimp with Scrambled Eggs</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Shrimp with Scrambled Eggs', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L47</span><span class="item-name">Shrimp with Lobster Sauce</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Shrimp with Lobster Sauce', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L48</span><span class="item-name">🌶 Shrimp with Pepper Salt</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Shrimp with Pepper Salt', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L49</span><span class="item-name">Shrimp Chop Suey</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Shrimp Chop Suey', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L50</span><span class="item-name">🌶 Kung Pao Fish Filet or Shrimp</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Kung Pao Fish Filet or Shrimp', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L51</span><span class="item-name">Sweet & Sour Shrimp or Fish Filet</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Sweet & Sour Shrimp or Fish Filet', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L52</span><span class="item-name">🌶 Szechuan Style Shrimp or Fish</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Szechuan Style Shrimp or Fish', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L53</span><span class="item-name">Cashew Nut Shrimp or Fish</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Cashew Nut Shrimp or Fish', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L54</span><span class="item-name">Snow Peas with Shrimp or Fish</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Snow Peas with Shrimp or Fish', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L55</span><span class="item-name">Three Flavor with Oyster Sauce</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Three Flavor with Oyster Sauce', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L56</span><span class="item-name">🌶 Kung Pao Three Flavor</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Kung Pao Three Flavor', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L57</span><span class="item-name">Fresh Squid with Vegetable</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Fresh Squid with Vegetable', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L58</span><span class="item-name">Fresh Squid w/ Black Bean Sauce</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Fresh Squid w/ Black Bean Sauce', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L59</span><span class="item-name">Fish Filet w/ Mushroom in Chinese Rice Wine</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Fish Filet w/ Mushroom in Chinese Rice Wine', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L60</span><span class="item-name">Fish Fillet with Brown Sauce</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Fish Fillet with Brown Sauce', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L61</span><span class="item-name">Fish Fillet or Shrimp with Vegetable</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Fish Fillet or Shrimp with Vegetable', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L62</span><span class="item-name">Fish Fillet or Shrimp w/ Black Bean Sauce</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Fish Fillet or Shrimp w/ Black Bean Sauce', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L63</span><span class="item-name">Fish Fillet or Shrimp with Broccoli</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('Fish Fillet or Shrimp with Broccoli', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L64</span><span class="item-name">🌶 House Special Curry Seafood</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('House Special Curry Seafood', 16.25)">+</button></div>
+      <div class="menu-item"><div class="item-info"><span class="item-num">L65</span><span class="item-name">House Special Egg Foo-young</span></div><span class="item-price">$16.25</span><button class="add-btn" onclick="addToCart('House Special Egg Foo-young', 16.25)">+</button></div>
+    </div>
+
+    <div class="cta-banner">
+      <h2>🛒 Ready to Order?</h2>
+      <p>Free delivery on orders $25+ within 2 miles</p>
+      <a href="/cart" class="btn-gold">View Cart & Checkout →</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Jade Wok 萬里香 — 625 W College St, Ste 109, Los Angeles, CA 90012</p>
+    <p><a href="/">Home</a> · <a href="tel:2136288288">(213) 628-8288</a></p>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="/static/script.js"></script>
+</body>
+</html>

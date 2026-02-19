@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart — Jade Wok 萬里香</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥡</text></svg>">
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a href="/" class="logo">🥢 Jade Wok <span>萬里香</span></a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/menu">Menu</a>
+        <a href="/cart">Cart <span class="cart-badge cart-count" style="display:none">0</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="section">
+    <h2 class="section-title">Your Cart</h2>
+
+    <div id="cart-empty" class="cart-empty">
+      <div class="emoji">🛒</div>
+      <h3>Your cart is empty</h3>
+      <p style="margin:1rem 0">Browse our delicious menu to get started!</p>
+      <a href="/menu" class="btn-outline">Browse Menu →</a>
+    </div>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <div id="cart-summary" class="cart-summary" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cart-total-amount">$0.00</span>
+      </div>
+
+      <form id="order-form">
+        <div class="form-group">
+          <label for="cust-name">Your Name *</label>
+          <input type="text" id="cust-name" required placeholder="John Doe">
+        </div>
+        <div class="form-group">
+          <label for="cust-phone">Phone Number *</label>
+          <input type="tel" id="cust-phone" required placeholder="(213) 555-1234">
+        </div>
+        <div class="form-group">
+          <label for="cust-address">Delivery Address</label>
+          <textarea id="cust-address" placeholder="Leave blank for pickup"></textarea>
+          <small>Free delivery on orders $25+ within 2 miles. Leave blank for pickup.</small>
+        </div>
+        <button type="submit" id="submit-btn" class="btn-primary">🍜 Place Order</button>
+      </form>
+    </div>
+
+    <div id="order-success" class="order-success">
+      <div class="check">✅</div>
+      <h2>Order Placed!</h2>
+      <p style="margin:0.8rem 0;font-size:1.1rem">Your order <strong>#<span id="order-number"></span></strong> has been received.</p>
+      <p style="color:var(--gray)">We'll prepare your food shortly. For questions, call <a href="tel:2136288288">(213) 628-8288</a></p>
+      <a href="/menu" class="btn-outline" style="margin-top:1.5rem">Order More →</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Jade Wok 萬里香 — 625 W College St, Ste 109, Los Angeles, CA 90012</p>
+    <p><a href="/">Home</a> · <a href="tel:2136288288">(213) 628-8288</a></p>
+  </footer>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
